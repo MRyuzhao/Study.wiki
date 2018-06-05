@@ -1,81 +1,81 @@
-=开发团队=
-==基础技术==
-*整洁代码 [[文件:Clean code.pdf|缩略图]]
-*[http://www.w3school.com.cn/html5/ HTML5]
-*[http://www.w3school.com.cn/b.asp JavaScript]
-*[http://www.w3school.com.cn/css/index.asp CSS]
-*[http://www.w3school.com.cn/css3/index.asp CSS3]
-*[http://www.w3school.com.cn/sql/index.asp SQL]
-*[http://www.w3school.com.cn/jquery/index.asp jQuery]
-*.Net
-*ASP.Net
-*Web API
-*ORM
-*#[https://github.com/StackExchange/Dapper Dapper]
-*#[http://www.entityframeworktutorial.net/ EF/EF core] [http://www.entityframeworktutorial.net/code-first/what-is-code-first.aspx EF Code first]
-*#[http://nhibernate.info/ Nhibernate]
-*IOC 
-*#[http://www.castleproject.org/projects/windsor/ Castle Windsor]
-*单元测试 [[文件:Unit tests.pdf|缩略图]]
+# 开发团队
+## 基础技术
+* 整洁代码 [[文件:Clean code.pdf|缩略图]]
+* [HTML5](http://www.w3school.com.cn/html5/)
+* [JavaScript](http://www.w3school.com.cn/b.asp)
+* [CSS](http://www.w3school.com.cn/css/index.asp )
+* [CSS3](http://www.w3school.com.cn/css3/index.asp )
+* [SQL](http://www.w3school.com.cn/sql/index.asp )
+* [jQuery](http://www.w3school.com.cn/jquery/index.asp )
+* .Net
+* ASP.Net
+* Web API
+* ORM
+** [Dapper](https://github.com/StackExchange/Dapper )
+** [EF/EF core](http://www.entityframeworktutorial.net/)[EF Code first] (http://www.entityframeworktutorial.net/code-first/what-is-code-first.aspx )
+** [Nhibernate](http://nhibernate.info/ )
+* IOC 
+* #[http://www.castleproject.org/projects/windsor/ Castle Windsor]
+* 单元测试 [[文件:Unit tests.pdf|缩略图]]
 
-==通信服务类，Windows平台==
+## 通信服务类，Windows平台
 *[https://github.com/kerryjiang/SuperSocket SuperSocket]
 
-==Web类应用==
-===后台===
+##Web类应用
+###后台
 *[https://msdn.microsoft.com/zh-cn/library/hh833994(v=vs.108).aspx WebAPI]
 *[https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-web-api?view=aspnetcore-2.0 ASP.NET Core]
-===前台===
+###前台
 *[https://angularjs.org/ Angularjs]（原项目维护用，新项目不使用）
 *[https://cn.vuejs.org/v2/guide/ VUE] 或者 [https://reactjs.org/ React]
 *UI框架[https://vuematerial.io/ VueMaterial] 或者 [http://ant.design/docs/react/introduce-cn Ant Design of React]
 *UI设计原则[https://material.io/design/ Material Design] 或者 [http://ant.design/index-cn Ant Design]
 
-==缓存技术（高级）==
+##缓存技术（高级）
 *[https://redis.io/ Redis]
 *[https://github.com/StackExchange/StackExchange.Redis Redis C# client]
 
-==全文检索（高级）==
+##全文检索（高级）
 *[https://www.elastic.co/guide/cn/elasticsearch/guide/current/index.html ElasticsSearch]
 
-==架构方法论（高级）==
+##架构方法论（高级）
 *[https://baike.baidu.com/item/DDD/3539802#viewPageContent Domain Driven Design]
 
-==微服务架构（技术储备，暂时不做实际业务）==
+##微服务架构（技术储备，暂时不做实际业务）
 *[http://projects.spring.io/spring-cloud/ Spring Cloud](涉及Java)
 *[https://azure.microsoft.com/en-us/services/service-fabric/ Service Fabric](涉及.Net Core)
 
-==容器技术（技术储备，暂时不做实际业务）==
+##容器技术（技术储备，暂时不做实际业务）
 *[https://kubernetes.io/ Kubernetes]
-*[https://docs.docker.com/ Docker]
-
-=移动开发团队=
-==基础==
+*[https://docs.docker.com/ Do=cker]
+=
+# 移动开发团队
+## 基础
 *iOS 
 *#[https://www.apple.com/cn/swift/ Swift]
 *#后续完善
 *Android
 *#后续完善
-==跨平台开发(技术储备，暂时不做实际业务)==
+## 跨平台开发(技术储备，暂时不做实际业务)
 *[https://www.xamarin.com/ Xamarin]（基于C#）
 
-=测试团队=
+# 测试团队
 *[https://www.python.org/ Python]
 *[https://www.katalon.com/ Katalon Studio]
-*[http://www.seleniumhq.org/ Selenium]
+*[http://www.seleniumhq.org/ Se=nium]
 
-=UI/UX设计团队=
-==简介==
+# =U==UX==设计团队
+##简介
 *[https://en.wikipedia.org/wiki/User_interface_design UI]
-*[https://en.wikipedia.org/wiki/User_experience_design UX]
+*[https://en.wikipedia.org/wiki/User_experience_des==n ==UX]
 
-==框架==
+##框架
 *[https://material.io/design/ Material Design]
 *[https://en.wikipedia.org/wiki/Metro_(design_language) Metro]
 *[http://getbootstrap.com/ Bootstrap]
-*[http://ant.design/index-cn Ant Design]
+*[http://ant.design/index-cn Ant ==si==gn]
 
-==工具==
+##工具
 *[https://www.sketchapp.com/ Sketch](Mac only)
 *[https://helpx.adobe.com/xd/how-to/web-mobile-app-ui-ux-design-basics.html Adobe XD]
 *[https://reactstudio.com/ React Studio](Mac only, React only, free)
